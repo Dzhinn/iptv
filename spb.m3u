@@ -1,0 +1,231 @@
+#EXTM3U
+#EXTINF:-1,первый канал
+http://gorod.tv/s/live/1/86.169.51.136/0/0.m3u8
+#EXTINF:-1,россия 1
+http://gorod.tv/s/live/2/86.169.51.136/0/0.m3u8
+#EXTINF:-1,РЕН ТВ
+http://gorod.tv/s/live/6/86.169.51.136/0/0.m3u8
+#EXTINF:-1,ТНТ
+http://gorod.tv/s/live/7/86.169.51.136/0/0.m3u8
+#EXTINF:-1,5 пятый
+http://gorod.tv/s/live/10/86.169.51.136/0/0.m3u8
+#EXTINF:-1,ТВЦ
+http://gorod.tv/s/live/11/86.169.51.136/0/0.m3u8
+#EXTINF:-1,2х2
+http://gorod.tv/s/live/23/86.169.51.136/0/0.m3u8
+#EXTINF:-1,КХЛ
+http://gorod.tv/s/live/503/86.169.51.136/0/0.m3u8
+#EXTINF:-1,?¿?¿?¿?¿?
+http://gorod.tv/s/live/14/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Матч!
+http://gorod.tv/s/live/3/86.169.51.136/0/0.m3u8
+#EXTINF:-1,НТВ
+http://gorod.tv/s/live/4/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Россия 24
+http://gorod.tv/s/live/5/86.169.51.136/0/0.m3u8
+#EXTINF:-1,СТС
+http://gorod.tv/s/live/8/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Ю
+http://gorod.tv/s/live/9/86.169.51.136/0/0.m3u8
+#EXTINF:-1,ТВ3
+http://gorod.tv/s/live/12/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Carton Network
+http://gorod.tv/s/live/601/86.169.51.136/0/0.m3u8
+#EXTINF:-1,МУЛЬТ HD
+http://gorod.tv/s/live/614/86.169.51.136/0/0.m3u8
+#EXTINF:-1,JIM JUM
+http://gorod.tv/s/live/613/86.169.51.136/0/0.m3u8
+#EXTINF:-1,ДЕТСКИЙ МИР
+http://gorod.tv/s/live/611/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Радость Моя
+http://gorod.tv/s/live/612/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Gulli Girl
+http://gorod.tv/s/live/609/86.169.51.136/0/0.m3u8
+#EXTINF:-1,TIJI
+http://gorod.tv/s/live/608/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Карусель
+http://gorod.tv/s/live/607/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Disney
+http://gorod.tv/s/live/603/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Мульт Мания
+http://gorod.tv/s/live/604/86.169.51.136/0/0.m3u8
+#EXTINF:-1,NICK Jr
+http://gorod.tv/s/live/602/86.169.51.136/0/0.m3u8
+#EXTINF:-1,WF
+http://gorod.tv/s/live/401/86.169.51.136/1/0.m3u8
+#EXTINF:-1,МИР
+http://gorod.tv/s/live/402/86.169.51.136/1/0.m3u8
+#EXTINF:-1,Наука2.0
+http://gorod.tv/s/live/414/86.169.51.136/0/0.m3u8
+#EXTINF:-1,МАМА
+http://gorod.tv/s/live/415/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Домашние животные
+http://gorod.tv/s/live/417/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Бобёр
+http://gorod.tv/s/live/418/86.169.51.136/0/0.m3u8
+#EXTINF:-1,История
+http://gorod.tv/s/live/419/86.169.51.136/0/0.m3u8
+#EXTINF:-1,History
+http://gorod.tv/s/live/420/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Загородная жизнь
+http://gorod.tv/s/live/421/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Discovery Channel
+http://gorod.tv/s/live/423/86.169.51.136/0/0.m3u8
+#EXTINF:-1,78
+http://gorod.tv/s/live/15/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Россия К
+http://gorod.tv/s/live/16/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Домашний
+http://gorod.tv/s/live/17/86.169.51.136/0/0.m3u8
+#EXTINF:-1,ТДК
+http://gorod.tv/s/live/18/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Звезда
+http://gorod.tv/s/live/19/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Санкт-Петербург
+http://gorod.tv/s/live/21/86.169.51.136/0/0.m3u8
+#EXTINF:-1,СТС
+http://gorod.tv/s/live/22/86.169.51.136/0/0.m3u8
+#EXTINF:-1,ОТР
+http://gorod.tv/s/live/24/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Матч! ТВ
+http://gorod.tv/s/live/53/86.169.51.136/0/0.m3u8
+#EXTINF:-1,VH1 Classic
+http://gorod.tv/s/live/106/86.169.51.136/0/0.m3u8
+#EXTINF:-1,МУЗ ТВ
+http://gorod.tv/s/live/108/86.169.51.136/0/0.m3u8
+#EXTINF:-1,BRiDGE TV
+http://gorod.tv/s/live/110/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Русский иллюзион
+http://gorod.tv/s/live/203/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Дом кино
+http://gorod.tv/s/live/207/86.169.51.136/0/0.m3u8
+#EXTINF:-1,a1
+http://gorod.tv/s/live/208/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Amedia Hit
+http://gorod.tv/s/live/210/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Amedia Premium
+http://gorod.tv/s/live/211/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Fox Life
+http://gorod.tv/s/live/248/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Fox
+http://gorod.tv/s/live/249/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Paramount Comedy
+http://gorod.tv/s/live/250/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Киносерия
+http://gorod.tv/s/live/253/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Кинокомедия
+http://gorod.tv/s/live/254/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Мужское кино
+http://gorod.tv/s/live/255/86.169.51.136/0/0.m3u8
+#EXTINF:-1,amc
+http://gorod.tv/s/live/256/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Sony Sci-Fi
+http://gorod.tv/s/live/258/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Sony Channel
+http://gorod.tv/s/live/259/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Sony Turbo
+http://gorod.tv/s/live/260/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Мир сериала
+http://gorod.tv/s/live/261/86.169.51.136/0/0.m3u8
+#EXTINF:-1,CBS Reality
+http://gorod.tv/s/live/262/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Shot TV
+http://gorod.tv/s/live/263/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Киномикс
+http://gorod.tv/s/live/265/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Киносемья
+http://gorod.tv/s/live/266/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Индийское кино
+http://gorod.tv/s/live/267/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Индийское кино
+http://gorod.tv/s/live/268/86.169.51.136/0/0.m3u8
+#EXTINF:-1,47
+http://gorod.tv/s/live/305/86.169.51.136/0/0.m3u8
+#EXTINF:-1,РБК
+http://gorod.tv/s/live/306/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Bloomberg
+http://gorod.tv/s/live/310/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Известия
+http://gorod.tv/s/live/311/86.169.51.136/0/0.m3u8
+#EXTINF:-1,World Fashion
+http://gorod.tv/s/live/401/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Мир
+http://gorod.tv/s/live/402/86.169.51.136/0/0.m3u8
+#EXTINF:-1,ID
+http://gorod.tv/s/live/403/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Психология 21
+http://gorod.tv/s/live/404/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Союз
+http://gorod.tv/s/live/406/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Nat Geo
+http://gorod.tv/s/live/407/86.169.51.136/0/0.m3u8
+#EXTINF:-1,DTX
+http://gorod.tv/s/live/410/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Eurosport 1
+http://gorod.tv/s/live/501/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Eurosport 2
+http://gorod.tv/s/live/502/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Матч! Арена
+http://gorod.tv/s/live/506/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Матч! Игра
+http://gorod.tv/s/live/507/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Матч! Боец
+http://gorod.tv/s/live/509/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Че!
+http://gorod.tv/s/live/802/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Оружие
+http://gorod.tv/s/live/804/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Мужской
+http://gorod.tv/s/live/805/86.169.51.136/0/0.m3u8
+#EXTINF:-1,TLC
+http://gorod.tv/s/live/806/86.169.51.136/0/0.m3u8
+#EXTINF:-1,СТС Love
+http://gorod.tv/s/live/807/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Extreme Sports
+http://gorod.tv/s/live/812/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Охотник и рыболов HD
+http://gorod.tv/s/live/814/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Outdoor
+http://gorod.tv/s/live/815/86.169.51.136/0/0.m3u8
+#EXTINF:-1,ТНТ  4
+http://gorod.tv/s/live/816/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Авто плюс
+http://gorod.tv/s/live/817/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Авто 24
+http://gorod.tv/s/live/819/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Кухня ТВ
+http://gorod.tv/s/live/820/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Travel Channel
+http://gorod.tv/s/live/925/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Первый канал HD
+http://gorod.tv/s/live/937/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Россия 1
+http://gorod.tv/s/live/938/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Матч! HD
+http://gorod.tv/s/live/939/86.169.51.136/0/0.m3u8
+#EXTINF:-1,kamera
+http://gorod.tv/s/live/883/86.169.51.136/0/0.m3u8
+#EXTINF:-1,kamera
+http://gorod.tv/s/live/884/86.169.51.136/0/0.m3u8
+#EXTINF:-1,kamera
+http://gorod.tv/s/live/885/86.169.51.136/0/0.m3u8
+#EXTINF:-1,kamera
+http://gorod.tv/s/live/886/86.169.51.136/0/0.m3u8
+#EXTINF:-1,kamera
+http://gorod.tv/s/live/887/86.169.51.136/0/0.m3u8
+#EXTINF:-1,kamera
+http://gorod.tv/s/live/888/86.169.51.136/0/0.m3u8
+#EXTINF:-1,kamera
+http://gorod.tv/s/live/889/86.169.51.136/0/0.m3u8
+#EXTINF:-1,kamera
+http://gorod.tv/s/live/890/86.169.51.136/0/0.m3u8
+#EXTINF:-1,kamera
+http://gorod.tv/s/live/897/86.169.51.136/0/0.m3u8
+#EXTINF:-1,kamera
+http://gorod.tv/s/live/898/86.169.51.136/0/0.m3u8
+#EXTINF:-1,kamera
+http://gorod.tv/s/live/899/86.169.51.136/0/0.m3u8
+#EXTINF:-1,kamera
+http://gorod.tv/s/live/896/86.169.51.136/0/0.m3u8
+#EXTINF:-1,Моя планета
+http://gorod.tv/s/live/413/86.169.51.136/0/0.m3u8
